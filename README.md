@@ -16,11 +16,6 @@ A simple web application built with Flask that allows users to upload an image a
 
 ## Demo
 
-After starting the Flask server, open the app in your browser at:
-
-http://127.0.0.1:5000
-
-
 Upload an image containing text and view the recognized text immediately below with the image side-by-side.
 
 ---
@@ -36,15 +31,14 @@ Upload an image containing text and view the recognized text immediately below w
 
 1. Clone this repository:
 
-git clone https://github.com/your-username/image-text-extractor.git
-cd image-text-extractor
+git clone https://github.com/asravankumar/ERAV4_Assignment2.git
+cd ERAV4_Assignment2
 
 
 2. (Recommended) Create a virtual environment and activate it:
 
 python3 -m venv venv
 source venv/bin/activate # Linux/MacOS
-venv\Scripts\activate # Windows
 
 
 3. Install Python dependencies:
@@ -69,21 +63,6 @@ pip install -r requirements.txt
 ### Running the Application
 
 python app.py
-
-
-Visit `http://127.0.0.1:5000` in your web browser.
-
----
-
-## Project Structure
-
-├── app.py # Main Flask application
-├── requirements.txt # Python dependencies
-├── templates/
-│ └── index.html # HTML template with Bootstrap
-├── uploads/ # Folder to store uploaded images (auto-created)
-└── README.md # Project documentation
-
 
 ---
 
